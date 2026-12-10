@@ -1,0 +1,12 @@
+
+ RUN  v2.1.9 /home/claude/quickorder
+
+ ✓ test/regras.test.js (26 tests) 9ms
+ ✓ test/caracterizacao.test.js (8 tests) 5ms
+ ✓ test/pedidos.inicial.test.js (3 tests) 3ms
+
+ Test Files  3 passed (3)
+      Tests  37 passed (37)
+   Start at  19:57:08
+   Duration  633ms (transform 66ms, setup 0ms, collect 76ms, tests 17ms, environment 0ms, prepare 174ms)
+

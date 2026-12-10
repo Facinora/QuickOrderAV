@@ -1,0 +1,11 @@
+DETECTADO  M1 desconto premium 10% -> 15%                          Tests  8 failed | 72 passed (80)
+DETECTADO  M2 descontos cumulativos (soma em vez de máximo)        Tests  5 failed | 75 passed (80)
+DETECTADO  M3 frete expresso 25 -> 20                              Tests  6 failed | 74 passed (80)
+DETECTADO  M4 aceita preço zero (> 0 vira >= 0)                    Tests  4 failed | 76 passed (80)
+DETECTADO  M5 remove o arredondamento                              Tests  8 failed | 72 passed (80)
+DETECTADO  M6 repositório devolve referência (sem cópia)           Tests  2 failed | 78 passed (80)
+DETECTADO  M7 desconto também incide sobre o frete                 Tests  13 failed | 67 passed (80)
+DETECTADO  M8 pedido vazio passa a ser aceito                      Tests  3 failed | 77 passed (80)
+DETECTADO  M9 cupom BLACK20 passa a 25%                            Tests  9 failed | 71 passed (80)
+
+Mutantes detectados: 9/9

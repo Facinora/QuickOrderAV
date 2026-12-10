@@ -1,0 +1,12 @@
+pedido vazio (R1)                                    => {"sucesso":true,"total":10}
+preço negativo (R2)                                  => {"sucesso":true,"total":-40}
+quantidade zero (R2)                                 => {"sucesso":true,"total":10}
+preço como texto "abc" (R2/R7)                       => {"sucesso":true,"total":null}
+itens indefinido (R7)                                => EXCEÇÃO: TypeError: Cannot read properties of undefined (reading 'length')
+premium + BLACK20, subtotal 130 (R4: esperado 114)   => {"sucesso":true,"total":103.6}
+só BLACK20, subtotal 130 (esperado 114)              => {"sucesso":true,"total":114}
+arredondamento 1,005 + frete (R6: esperado 11.01)    => {"sucesso":true,"total":11}
+
+Pedidos registrados após as chamadas acima (R1/R2/R7 exigem 0 registros inválidos): 7
+[{"itens":0,"total":10},{"itens":1,"total":-40},{"itens":1,"total":10},{"itens":1,"total":null},{"itens":1,"total":103.6},{"itens":1,"total":114},{"itens":1,"total":11}]
+Estado compartilhado: preço do item armazenado após mutação externa = 9999
